@@ -42,15 +42,15 @@
   <p class="lead">A <a href="https://sites.google.com/site/scelight/">Scelight</a> module for StarCraft II. For Zerg it shows how well you use your larva and injects; for Terran and Protoss, how busy your production was and how fast you spent your MULE and chrono energy. For one replay or averaged over many.</p>
 
   <div class="download">
-    <a class="button" href="LarvaSecondsLost-5.2.zip">Download version 5.2</a>
-    <span>LarvaSecondsLost-5.2.zip · 2644 KB · released 2027-01-02</span>
+    <a class="button" href="LarvaSecondsLost-6.0.zip">Download version 6.0</a>
+    <span>LarvaSecondsLost-6.0.zip · 2715 KB · released 2027-01-02</span>
   </div>
 
   <h2>What you get</h2>
   <div class="shots">
     <figure>
-      <a href="img/zerg-replay.png" data-full="img/zerg-replay.png"><img src="img/zerg-replay-thumb.png" alt="Zerg vs Terran replay ranked at pro: milestones and phase tables mostly green, resource lanes, supply, larva spending, a larva timeline per hatchery and the Terran production rails" loading="lazy"></a>
-      <figcaption><b>Zerg:</b> larva and injects per hatchery, supply blocks and the bank; every value ranked at the player's level, here among the pros (pro game, Serral vs Clem).</figcaption>
+      <a href="img/zerg-replay.png" data-full="img/zerg-replay.png"><img src="img/zerg-replay-thumb.png" alt="Zerg vs Terran replay ranked at pro: milestones and phase tables mostly green, resource lanes, supply, larva spending, a larva timeline per hatchery, the Terran production rails, and next to each gap histogram a list of what the player did in the long gaps" loading="lazy"></a>
+      <figcaption><b>Zerg:</b> larva and injects per hatchery, supply blocks and the bank; every value ranked at the player's level, here among the pros. Next to the histograms: what each player did in the long gaps (pro game, Serral vs Clem).</figcaption>
     </figure>
     <figure>
       <a href="img/terran-replay.png" data-full="img/terran-replay.png"><img src="img/terran-replay-thumb.png" alt="Terran replay: phase table, resource lanes, supply depots, MULE timing per Orbital Command and production uptime per group" loading="lazy"></a>
@@ -71,7 +71,8 @@
   <ul>
     <li><b>Larva timeline</b> per hatchery: when larva sat at 3 (wasted), inject uptime, and likely missed inject windows.</li>
     <li><b>Phase table</b>: Early, Mid, Late and End game columns with larva generated, larva missed, missed inject value and inject uptime.</li>
-    <li><b>Gap histograms</b>: next to the phase table, how often each length of larva spending gap, army production gap, MULE or chrono gap, or worker pause occurred, for the whole game or one phase, so your usual gaps and your long outliers stand out.</li>
+    <li><b>Gap histograms</b>: next to the phase table, how often each length of larva spending gap, inject gap, army production gap, MULE or chrono gap, or worker pause occurred, for the whole game or one phase, so your usual gaps and your long outliers stand out.</li>
+    <li><b>Long gaps</b>: what you were doing in the gaps longer than usual, such as creep spread, drones to minerals or fighting away, with the three longest gaps and the larva or idle production slots waiting in them. Click a gap to see it on the timeline.</li>
     <li><b>Benchmarks</b>: every ranked value names its level, "like Diamond" or "like GM", and turns green &#9650; or red &#9660; against the players at your own MMR (from the replay; for custom games from the league set on the hub).</li>
     <li><b>Zerg production capacity</b>: whether your larva kept up with your income, as a heat map lane (orange behind, green ahead) and a row of the phase table.</li>
     <li><b>Terran and Protoss</b>: worker and army production uptime, the Terran army production gap, reactor slots, production capacity against income, third base timing, army supply at 8:00, MULE and chrono gaps, and a rail per townhall, production building and research building. Ranked against league bands of the matchup in TvZ and PvZ, and in TvT, TvP and PvP where a value separates the leagues; shown for every 1v1.</li>
@@ -89,7 +90,7 @@
   <ol>
     <li>Download the zip above.</li>
     <li>Close Scelight.</li>
-    <li>Extract the zip into the folder that <b>contains</b> your <code>Scelight</code> folder. Afterwards this folder must exist: <code>Scelight/mod-x/larva-seconds-lost/5.2/</code></li>
+    <li>Extract the zip into the folder that <b>contains</b> your <code>Scelight</code> folder. Afterwards this folder must exist: <code>Scelight/mod-x/larva-seconds-lost/6.0/</code></li>
     <li>Start Scelight. Open <b>Help → About Scelight</b> (F1), then <b>Available Modules → Installed Modules</b>. Enable <b>Larva Seconds Lost</b> and restart Scelight.</li>
     <li>Open the new <b>Larva</b> page in the left tree.</li>
   </ol>
@@ -100,6 +101,7 @@
   <h2>Changes</h2>
   <!-- Newest first. One entry per published version. Edit release/site/index-template.html in the source repo, not the published page. -->
   <ul>
+    <li><b>6.0</b>: What fills the long gaps. An info button next to every gap histogram shows what the player did in the gaps longer than the game's mean: the activities that took most of the time (over 30 across the three races, such as creep spread, drones to minerals, fighting away or defending at home), how many gaps were long, and the three longest with the larva or the idle production slots waiting in them. Hover the button to read it, click it to keep it open. A click on a listed gap, or on a line of the histogram, marks that gap with the two time lines. New for Zerg: the inject gap has its own histogram. The list tells what was done, not why a gap got long. The Terran and Protoss activities are the newest part: feedback is welcome on Discord, <code>scorpion_rbp</code>.</li>
     <li><b>5.2</b>: Archon mode. People who share one base are now one player on the replay page: one block, named after all of them (<i>Ann + Ben</i>), with everything each of them did. Chrono boosts, MULEs, warp-ins and research orders of every partner count; before, only one partner's did, and a nexus could show no casts at all. Names, races and colors are right whatever the lobby order, a team against a team or against one person gets everything a 1v1 has, and the archon games Scelight itself cannot process open too. The multi analysis has a fourth filter, <b>Archon</b>, which averages the games of a team; the other filters leave archon games out. Other games show what they showed before.</li>
     <li><b>5.1</b>: Army losses difference. In a 1v1, every player block on the replay page gets a third thin lane under the supply and army value lanes. It compares the minerals and gas of all army units each player has lost since the start of the game, as in Scelight's <i>Army Resources Lost</i> chart: workers, buildings and static defense do not count. Green, over teal to indigo, while the player has lost less than the opponent; orange, over red to purple, while more; ten shades, over 500, 1,000, 2,000 and 4,000, then every 2,000 up to 16,000. Hover the lane for both players' losses so far and for the minerals and gas each player lost in that 7-second window.</li>
     <li><b>5.0.2</b>: Race icons. The replay page and the multi replay page show the player's race icon, the one of Scelight's replay lists, before each player's name. The <i>larva gap</i> is now called <i>larva spending gap</i>, in the tables, the gap histogram and the help.</li>
